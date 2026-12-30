@@ -10,7 +10,7 @@ services:
       - key: PYTHON_VERSION
         value: 3.11.11
       - key: FRONTEND_ORIGINS
-    value: https://agentshield-frontend-c0gc.onrender.com
+        value: https://agentshield-frontend-c0gc.onrender.com
 
   # Frontend - React + Vite
   - type: web
@@ -20,4 +20,4 @@ services:
     staticPublishPath: frontend/dist
     envVars:
       - key: VITE_API_BASE_URL
-    value: https://agentshield-backend-harl.onrender.com
+        value: https://agentshield-backend-harl.onrender.com
